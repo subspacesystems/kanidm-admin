@@ -21,6 +21,7 @@ fn main() {
 
     // Before the skip early-return too: test builds need it either way.
     emit_test_module_cfgs(&manifest_dir);
+    write_proxy_test_modules(&manifest_dir);
 
     // Always ensure ui/dist exists so the rust-embed derive in
     // frontend_assets.rs compiles - even when the build is skipped
@@ -63,6 +64,14 @@ fn emit_test_module_cfgs(manifest_dir: &Path) {
             println!("cargo::rustc-cfg=fork_test=\"{name}\"");
         }
     }
+}
+
+/// Skeleton: writes an empty `$OUT_DIR/proxy_test_modules.rs`. The task
+/// replaces this and `emit_test_module_cfgs` with the real generator.
+fn write_proxy_test_modules(_manifest_dir: &Path) {
+    let out = PathBuf::from(std::env::var("OUT_DIR").expect("OUT_DIR not set"));
+    std::fs::write(out.join("proxy_test_modules.rs"), "")
+        .unwrap_or_else(|e| panic!("failed to write proxy_test_modules.rs: {e}"));
 }
 
 fn skip_frontend_build() -> bool {
