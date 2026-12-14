@@ -18,9 +18,9 @@ allow-git = ["https://github.com/JM4ier/bisync"]
 [advisories]
 # In upstream's Cargo.lock as of 907b95a (2026-10-25). Accepted so a change fails only on a new
 # advisory; remove an entry once the lockfile no longer has it.
+# RUSTSEC-2026-0542 and later (through 0659) were added 2026-12-13: published after M3, in upstream's lockfile too.
 ignore = [
   { id = "RUSTSEC-2023-0071", reason = "rsa 0.9.10 (Marvin attack), through Kanidm's crates; upstream's lockfile" },
-  { id = "RUSTSEC-2026-0249", reason = "smartstring 1.0.1, unmaintained; upstream's lockfile" },
   { id = "RUSTSEC-2026-0285", reason = "rustls 0.23.44; upstream's lockfile" },
   { id = "RUSTSEC-2026-0346", reason = "rustls 0.23.44; upstream's lockfile" },
   { id = "RUSTSEC-2026-0347", reason = "rustls 0.23.44; upstream's lockfile" },
@@ -32,4 +32,10 @@ ignore = [
   { id = "RUSTSEC-2026-0387", reason = "crypto-bigint 0.5.5; upstream's lockfile" },
   { id = "RUSTSEC-2026-0440", reason = "astral-tokio-tar 0.6.4, unmaintained, through testcontainers; upstream's lockfile" },
   { id = "RUSTSEC-2026-0441", reason = "pin-utils 0.1.0, unmaintained; upstream's lockfile" },
+  { id = "RUSTSEC-2026-0542", reason = "humantime 2.3.0, unmaintained, no safe upgrade; upstream's lockfile" },
+  { id = "RUSTSEC-2026-0592", reason = "url 2.5.8, Url::origin() on nested blob: URLs; upstream's lockfile" },
+  { id = "RUSTSEC-2026-0594", reason = "cookie 0.18.2, nonces repeat across fork(); upstream's lockfile" },
+  { id = "RUSTSEC-2026-0649", reason = "serde_json 1.0.151, RawValue from Map; upstream's lockfile" },
+  { id = "RUSTSEC-2026-0650", reason = "serde_json 1.0.151, Value nesting depth; upstream's lockfile" },
+  { id = "RUSTSEC-2026-0659", reason = "serde_json 1.0.151, bool map key error message; upstream's lockfile" },
 ]
