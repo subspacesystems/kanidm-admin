@@ -20,7 +20,6 @@ fn main() {
     emit_kanidm_client_version(&manifest_dir);
 
     // Before the skip early-return too: test builds need it either way.
-    emit_test_module_cfgs(&manifest_dir);
     write_proxy_test_modules(&manifest_dir);
 
     // Always ensure ui/dist exists so the rust-embed derive in
@@ -47,30 +46,40 @@ fn ensure_ui_dist_exists(ui_dir: &Path) {
         .unwrap_or_else(|e| panic!("failed to create ui/dist: {e}"));
 }
 
-/// Emit `fork_test = "<dir>"` for every `tests/<dir>/mod.rs`, so src can
-/// include a test module (`#[path]`) only once its file exists. The
-/// tests directory is watched, so adding a module re-runs this script.
-fn emit_test_module_cfgs(manifest_dir: &Path) {
-    println!("cargo::rustc-check-cfg=cfg(fork_test, values(any()))");
+/// Write `$OUT_DIR/proxy_test_modules.rs`: one gated `mod <name>_integration;`
+/// per `tests/proxy_<name>/` directory that holds a `mod.rs`, sorted by name.
+/// src/proxy/mod.rs includes the file at module level; adding a test directory
+/// is all a feature needs. The tests directory is watched, so adding a module
+/// re-runs this script.
+fn write_proxy_test_modules(manifest_dir: &Path) {
     emit_rerun_if_changed(manifest_dir, "tests");
+    let mut modules = String::new();
     let Ok(entries) = std::fs::read_dir(manifest_dir.join("tests")) else {
+        write_proxy_test_modules_file(&modules);
         return;
     };
-    for entry in entries.flatten() {
-        if !entry.path().join("mod.rs").is_file() {
-            continue;
-        }
-        if let Some(name) = entry.file_name().to_str() {
-            println!("cargo::rustc-cfg=fork_test=\"{name}\"");
-        }
+    let mut dirs: Vec<String> = entries
+        .flatten()
+        .map(|e| e.file_name().to_string_lossy().into_owned())
+        .filter(|name| {
+            name.starts_with("proxy_") && manifest_dir.join("tests").join(name).join("mod.rs").is_file()
+        })
+        .collect();
+    dirs.sort();
+    for dir in dirs {
+        let name = dir.strip_prefix("proxy_").unwrap();
+        let path = manifest_dir.join("tests").join(&dir).join("mod.rs");
+        modules.push_str(&format!(
+            "#[cfg(all(test, feature = \"testcontainer\"))]\n#[path = {:?}]\nmod {name}_integration;\n\n",
+            path.to_str().expect("tests path is valid UTF-8")
+        ));
     }
+    write_proxy_test_modules_file(&modules);
 }
 
-/// Skeleton: writes an empty `$OUT_DIR/proxy_test_modules.rs`. The task
-/// replaces this and `emit_test_module_cfgs` with the real generator.
-fn write_proxy_test_modules(_manifest_dir: &Path) {
+fn write_proxy_test_modules_file(content: &str) {
     let out = PathBuf::from(std::env::var("OUT_DIR").expect("OUT_DIR not set"));
-    std::fs::write(out.join("proxy_test_modules.rs"), "")
+    std::fs::write(out.join("proxy_test_modules.rs"), content)
         .unwrap_or_else(|e| panic!("failed to write proxy_test_modules.rs: {e}"));
 }
 
