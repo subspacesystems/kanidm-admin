@@ -2849,6 +2849,110 @@
   <source>Clear entry manager</source>
   <target state="needs-review-translation">清除条目管理者</target>
 </trans-unit>
+<trans-unit id="s80acac14105bafc7">
+  <source>Failed to load schema attributes</source>
+  <target state="needs-review-translation">无法加载架构属性</target>
+</trans-unit>
+<trans-unit id="sf0e061c32c8434b2">
+  <source>Syntax</source>
+  <target state="needs-review-translation">语法</target>
+</trans-unit>
+<trans-unit id="sadc1c0aa93d9095b">
+  <source>Multivalue</source>
+  <target state="needs-review-translation">多值</target>
+</trans-unit>
+<trans-unit id="scb489a1a173ac3f0">
+  <source>Yes</source>
+  <target state="needs-review-translation">是</target>
+</trans-unit>
+<trans-unit id="scd22f7a4d5963666">
+  <source>Unique</source>
+  <target state="needs-review-translation">唯一</target>
+</trans-unit>
+<trans-unit id="s4e0920bd59721c00">
+  <source>Back to System</source>
+  <target state="needs-review-translation">返回系统</target>
+</trans-unit>
+<trans-unit id="s47cf3b789c0d623a">
+  <source>Filter attributes...</source>
+  <target state="needs-review-translation">筛选属性...</target>
+</trans-unit>
+<trans-unit id="sd737527308c6ffe3">
+  <source>No attribute types found.</source>
+  <target state="needs-review-translation">未找到属性类型。</target>
+</trans-unit>
+<trans-unit id="s5df4eb1350801a96">
+  <source>Schema</source>
+  <target state="needs-review-translation">架构</target>
+</trans-unit>
+<trans-unit id="sb3b5c62e11142d8e">
+  <source>Browse the attribute types defined in Kanidm's schema.</source>
+  <target state="needs-review-translation">浏览 Kanidm 架构中定义的属性类型。</target>
+</trans-unit>
+<trans-unit id="se2ea3985c43030a7">
+  <source>Schema attributes</source>
+  <target state="needs-review-translation">架构属性</target>
+</trans-unit>
+<trans-unit id="sc4228cab8024b7b2">
+  <source>Failed to load schema classes</source>
+  <target state="needs-review-translation">加载架构类失败</target>
+</trans-unit>
+<trans-unit id="s1e187019b5262aa6">
+  <source>May</source>
+  <target state="needs-review-translation">可包含</target>
+</trans-unit>
+<trans-unit id="se0fa6dae94535b88">
+  <source>Must</source>
+  <target state="needs-review-translation">必须包含</target>
+</trans-unit>
+<trans-unit id="scc0a52423acf0343">
+  <source>Supplements</source>
+  <target state="needs-review-translation">补充</target>
+</trans-unit>
+<trans-unit id="sed12f64f972ab18e">
+  <source>Excludes</source>
+  <target state="needs-review-translation">排除</target>
+</trans-unit>
+<trans-unit id="s832e00c194b5d69b">
+  <source>Back to classes</source>
+  <target state="needs-review-translation">返回类列表</target>
+</trans-unit>
+<trans-unit id="s5867a1fbc93e1cb4">
+  <source>Class not found.</source>
+  <target state="needs-review-translation">未找到类。</target>
+</trans-unit>
+<trans-unit id="saa38b47ddc819fce">
+  <source>Attributes a class may have.</source>
+  <target state="needs-review-translation">类可以拥有的属性。</target>
+</trans-unit>
+<trans-unit id="s9d343efb359d6ea1">
+  <source>Attributes every entry of this class must have.</source>
+  <target state="needs-review-translation">该类的每个条目都必须拥有的属性。</target>
+</trans-unit>
+<trans-unit id="s2c625216adb0d1e8">
+  <source>Classes added to every entry of this class.</source>
+  <target state="needs-review-translation">添加到该类每个条目的类。</target>
+</trans-unit>
+<trans-unit id="sf78b17bd3ca85d6c">
+  <source>Classes that cannot coexist with this class.</source>
+  <target state="needs-review-translation">不能与该类共存的类。</target>
+</trans-unit>
+<trans-unit id="s58c7815714d30c73">
+  <source>Filter classes...</source>
+  <target state="needs-review-translation">筛选类...</target>
+</trans-unit>
+<trans-unit id="se81c546fb3cccc30">
+  <source>No classes found.</source>
+  <target state="needs-review-translation">未找到类。</target>
+</trans-unit>
+<trans-unit id="s675f4a26df9165ab">
+  <source>Browse the classes defined in Kanidm's schema.</source>
+  <target state="needs-review-translation">浏览 Kanidm 架构中定义的类。</target>
+</trans-unit>
+<trans-unit id="s103f038ba1b34e12">
+  <source>Schema classes</source>
+  <target state="needs-review-translation">架构类</target>
+</trans-unit>
 </body>
 </file>
 </xliff>

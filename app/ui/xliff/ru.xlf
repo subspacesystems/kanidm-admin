@@ -2849,6 +2849,110 @@
   <source>Clear entry manager</source>
   <target state="needs-review-translation">Очистить менеджера записи</target>
 </trans-unit>
+<trans-unit id="s80acac14105bafc7">
+  <source>Failed to load schema attributes</source>
+  <target state="needs-review-translation">Не удалось загрузить атрибуты схемы</target>
+</trans-unit>
+<trans-unit id="sf0e061c32c8434b2">
+  <source>Syntax</source>
+  <target state="needs-review-translation">Синтаксис</target>
+</trans-unit>
+<trans-unit id="sadc1c0aa93d9095b">
+  <source>Multivalue</source>
+  <target state="needs-review-translation">Многозначный</target>
+</trans-unit>
+<trans-unit id="scb489a1a173ac3f0">
+  <source>Yes</source>
+  <target state="needs-review-translation">Да</target>
+</trans-unit>
+<trans-unit id="scd22f7a4d5963666">
+  <source>Unique</source>
+  <target state="needs-review-translation">Уникальный</target>
+</trans-unit>
+<trans-unit id="s4e0920bd59721c00">
+  <source>Back to System</source>
+  <target state="needs-review-translation">Назад к системе</target>
+</trans-unit>
+<trans-unit id="s47cf3b789c0d623a">
+  <source>Filter attributes...</source>
+  <target state="needs-review-translation">Фильтр атрибутов...</target>
+</trans-unit>
+<trans-unit id="sd737527308c6ffe3">
+  <source>No attribute types found.</source>
+  <target state="needs-review-translation">Типы атрибутов не найдены.</target>
+</trans-unit>
+<trans-unit id="s5df4eb1350801a96">
+  <source>Schema</source>
+  <target state="needs-review-translation">Схема</target>
+</trans-unit>
+<trans-unit id="sb3b5c62e11142d8e">
+  <source>Browse the attribute types defined in Kanidm's schema.</source>
+  <target state="needs-review-translation">Просмотрите типы атрибутов, определённые в схеме Kanidm.</target>
+</trans-unit>
+<trans-unit id="se2ea3985c43030a7">
+  <source>Schema attributes</source>
+  <target state="needs-review-translation">Атрибуты схемы</target>
+</trans-unit>
+<trans-unit id="sc4228cab8024b7b2">
+  <source>Failed to load schema classes</source>
+  <target state="needs-review-translation">Не удалось загрузить классы схемы</target>
+</trans-unit>
+<trans-unit id="s1e187019b5262aa6">
+  <source>May</source>
+  <target state="needs-review-translation">Может</target>
+</trans-unit>
+<trans-unit id="se0fa6dae94535b88">
+  <source>Must</source>
+  <target state="needs-review-translation">Должен</target>
+</trans-unit>
+<trans-unit id="scc0a52423acf0343">
+  <source>Supplements</source>
+  <target state="needs-review-translation">Дополнения</target>
+</trans-unit>
+<trans-unit id="sed12f64f972ab18e">
+  <source>Excludes</source>
+  <target state="needs-review-translation">Исключения</target>
+</trans-unit>
+<trans-unit id="s832e00c194b5d69b">
+  <source>Back to classes</source>
+  <target state="needs-review-translation">Назад к классам</target>
+</trans-unit>
+<trans-unit id="s5867a1fbc93e1cb4">
+  <source>Class not found.</source>
+  <target state="needs-review-translation">Класс не найден.</target>
+</trans-unit>
+<trans-unit id="saa38b47ddc819fce">
+  <source>Attributes a class may have.</source>
+  <target state="needs-review-translation">Атрибуты, которые может иметь класс.</target>
+</trans-unit>
+<trans-unit id="s9d343efb359d6ea1">
+  <source>Attributes every entry of this class must have.</source>
+  <target state="needs-review-translation">Атрибуты, которые должна иметь каждая запись этого класса.</target>
+</trans-unit>
+<trans-unit id="s2c625216adb0d1e8">
+  <source>Classes added to every entry of this class.</source>
+  <target state="needs-review-translation">Классы, добавляемые к каждой записи этого класса.</target>
+</trans-unit>
+<trans-unit id="sf78b17bd3ca85d6c">
+  <source>Classes that cannot coexist with this class.</source>
+  <target state="needs-review-translation">Классы, которые не могут сосуществовать с этим классом.</target>
+</trans-unit>
+<trans-unit id="s58c7815714d30c73">
+  <source>Filter classes...</source>
+  <target state="needs-review-translation">Фильтр классов...</target>
+</trans-unit>
+<trans-unit id="se81c546fb3cccc30">
+  <source>No classes found.</source>
+  <target state="needs-review-translation">Классы не найдены.</target>
+</trans-unit>
+<trans-unit id="s675f4a26df9165ab">
+  <source>Browse the classes defined in Kanidm's schema.</source>
+  <target state="needs-review-translation">Просмотрите классы, определённые в схеме Kanidm.</target>
+</trans-unit>
+<trans-unit id="s103f038ba1b34e12">
+  <source>Schema classes</source>
+  <target state="needs-review-translation">Классы схемы</target>
+</trans-unit>
 </body>
 </file>
 </xliff>
