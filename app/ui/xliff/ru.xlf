@@ -2813,6 +2813,18 @@
   <source>Go to home page</source>
   <target>На главную страницу</target>
 </trans-unit>
+<trans-unit id="s51a6024805acd2b8">
+  <source>Softlock cleared.</source>
+  <target state="needs-review-translation">Блокировка снята.</target>
+</trans-unit>
+<trans-unit id="sf61181ee66a36073">
+  <source>Failed to clear softlock.</source>
+  <target state="needs-review-translation">Не удалось снять блокировку.</target>
+</trans-unit>
+<trans-unit id="s770b7ab6c0f238fd">
+  <source>Clear softlock</source>
+  <target state="needs-review-translation">Сбросить блокировку</target>
+</trans-unit>
 </body>
 </file>
 </xliff>
